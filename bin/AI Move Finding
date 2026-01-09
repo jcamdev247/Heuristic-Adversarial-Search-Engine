@@ -1,0 +1,28 @@
+Neutral Initial Placement: Random placement if no tactical adavantage  nor center, corners and sides
+Neutral: Random placement if no tactical advantage found, probably center
+Defense: Cap OPEN END line of 4 of opp stones or LOSE.
+Defense: Block a potential line of three, find and cap 2 of opp stones
+Defense: Block a potential line of three if both ends of the 2 stone row are open
+Neutral Line Formation: Creating a line of two stones, which starts to set up potential threats.
+Offense: Stone placement to begin capture of stones.
+Defense: Moving to foul an immediate capture threat by the opponent
+Offense: Create fork by placement with the most potential for offense and capturing.
+Defense: Identify areas where forks are possible and capture them
+Defense: Block a potential line of four, find and cap 3 of opp stones
+Offense: Create a potential line of three, find and cap 2 of own stones
+Defense: Block a potential line of fourth if both ends of the 3 stone row are open
+Defense: Create a potential line of four, find and cap 3 of own stones
+Offense: Create a potential line of four, find and cap 3 of own stones
+Offense: Capture of stones, sandwich any 2 opp stones
+Defense: Cap line of 4 of opp stones or LOSE.
+WIN: Cap line of 5, either
+
+(1) Try to keep AI code simple at first by locating all AI Moves in any direction with a two stone capture see below:
+
+HINT: I copied my method to find all two stone captures (in any direction) and then modified it to do the same except looking an EMPTY or ERASED end cap instead of the other player marble, i.e., an AI Move.
+
+(2) THEN ADD all AI moves that shows blue 4 in a row stones in all directions with a computer end cap (this would be game over if the human could move the 5th stone in a row and win).
+
+(3) The add all AIMOVES you need to play the game with Intelligence.
+
+Keep track of the number of AI Moves that are possible and show them on the screen in Debug Mode (see class demo).

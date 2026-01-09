@@ -1,0 +1,48 @@
+AI Notes
+• All students to start working on phase 2 of the Pente AI project immediately.
+• All students to implement AI moves and priorities within the existing AI Move and All AI Moves classes.
+• All students to limit the number of priorities to 15 in their implementation.
+• All students to show basic priorities or numbers on the screen by the next meeting.
+• All students to aim for completing phase 2 by March 24th.
+• Dr. Webster to create another video with more details on AI implementation in the coming weeks.
+• Dr. Webster to update the canvas page to explicitly state that students must ask permission to add new classes.
+• Dr. Webster to fix the priority for 3 captures in his code.
+• All students to attend the next meeting on March 10th to discuss progress.
+
+AI CODE - Program the computer player of this game using AI and OOP
+
+(1) Try to keep AI code simple at first by locating all AI Moves in any direction with a two stone capture see below:
+
+HINT: I copied my method to find all two stone captures (in any direction) and then modified it to do the same except looking an EMPTY or ERASED end cap instead of the other player marble, i.e., an AI Move.
+
+(2) THEN ADD all AI moves that shows blue 4 in a row stones in all directions with a computer end cap (this would be game over if the human could move the 5th stone in a row and win).
+
+(3) The add all AIMOVES you need to play the game with Intelligence.
+
+Keep track of the number of AI Moves that are possible and show them on the screen in Debug Mode (see class demo).
+
+Things to keep track of in AIMoves
+
+
+
+(1) Defensive AI Moves that detect a BLUE 3 in a row in all directions by the Human uncapped by the computer  (you must either win the game with this current move or put a stone on the end cap or it will be 4 in a row by the Human uncapped and the next Human move wins for the Human;
+
+
+
+(2) Offensive AI Moves that detect a 3 in a row in all directions by the Computer uncapped by the Human  (you may win the game with this move - if the Human does not put a stone on the end cap it will be 4 in a row by the Computer uncapped and the next Computer move wins for the Computer;
+
+
+
+(3) Offensive AI Moves that detect a 4 in a row in any direction by the Computer uncapped by the Human  (you WILL win the game with this move so set its priority to the highest 15. I use priorities 1-15 with 1 being the lowest and 15 being the highest and with a 15 priority move the Computer wins the game!
+
+MORE AI HINTS:
+
+I have found that showing my potential AI Moves Priorities on the board will help you debug you AI Move Priorities. Note AI Move Priorities need to be dynamic, i.e., when the number of captures is 4 then all potential AI moves that capture should have the maximum priority since the next capture for the computer wins!!! Note the Red Marble shows that it is the highest move priority possible, i.e., if the Computer goes there then the Computer wins.
+
+Make sure to have dynamic AIMove priorities see below if blue has 4 captures the next Blue capture human wins so set high priority to avoiding captures
+
+See in class demo of my Solution.
+
+In MyDebug Mode you MUST Mark All possible AI moves with int numbers that are the AI move Priority.
+
+Replace # with the actual numbers 1-15 with 15 the highest (Red Marble is on the 15).
